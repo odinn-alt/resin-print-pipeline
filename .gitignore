@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.stl
+*.glb
+*.obj
+*.goo
+*.lys
+*.blend
+*.pdf
+*_islands.json
