@@ -1,0 +1,4 @@
+# Known false positives (gitleaks fingerprints). Each one checked by hand.
+# An error message ("KeyError: ...") quoted from a GitHub issue in the image-to-3D research, not a key.
+243f0d4aa5803151ad29e1d7024faba978d98dcf:MD/research/local-image-to-3d/report.md:generic-api-key:41
+243f0d4aa5803151ad29e1d7024faba978d98dcf:MD/research/local-image-to-3d/notes/hardware_feasibility_blackwell_16gb.md:generic-api-key:63

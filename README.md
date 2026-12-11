@@ -84,3 +84,7 @@ write if anything private is left. Do not edit `TOOLS/`, `LOG/`, `MD/` or the st
 
 Built by Odinn with Claude Code and ChatGPT Codex. The folder layout follows the
 [workspace-system](https://github.com/odinn-alt/workspace-system) method.
+
+## License
+
+Code, scripts and config: [MIT](LICENSE). Written docs: [CC BY 4.0](LICENSE-docs).

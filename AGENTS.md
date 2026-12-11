@@ -6,6 +6,9 @@ working folder (models, sliced files, personal designs) stays private.
 | Path | What |
 |---|---|
 | `README.md` | Front page: pipeline, interesting parts, numbers |
+| `LICENSE`, `LICENSE-docs` | MIT for code, scripts and config; CC BY 4.0 for written docs |
+| `.github/workflows/gitleaks.yml` | Secret scan of the full history on every push and pull request; false positives go in `.gitleaksignore` |
+| `.gitleaksignore` | Fingerprints of the two checked false positives (an error message in the research notes) |
 | `IMPORTS/`, `CUSTOM/`, `GOO/`, `TOOLS/`, `LOG/` | Pipeline steps; each has a `CONTEXT.md`. Generated |
 | `MD/` | Every process doc and the image-to-3D research. Generated |
 | `export/export_public.py` | `py -3 export/export_public.py <private print folder>`; rebuilds the generated folders, leak-checks |
