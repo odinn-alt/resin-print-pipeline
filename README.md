@@ -77,6 +77,7 @@ write if anything private is left. Do not edit `TOOLS/`, `LOG/`, `MD/` or the st
 
 ## Start here
 
+- [Parts list](docs/parts.md): every piece of hardware, consumable and program, with exact models.
 - [Walkthrough](docs/walkthrough.md): from an unboxed printer to a verified, logged first print.
 - [Wiki](docs/wiki/README.md): history, architecture, decisions and what went wrong.
 - [Docs index](docs/README.md): every doc in `MD/`.

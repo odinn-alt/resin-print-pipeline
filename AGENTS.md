@@ -13,6 +13,7 @@ working folder (models, sliced files, personal designs) stays private.
 | `MD/` | Every process doc and the image-to-3D research. Generated |
 | `export/export_public.py` | `py -3 export/export_public.py <private print folder>`; rebuilds the generated folders, leak-checks |
 | `docs/walkthrough.md` | Unboxed printer to a verified, logged first print |
+| `docs/parts.md` | Parts list: exact models, why, what was not bought. No prices |
 | `docs/wiki/`, `docs/worklog/` | Six-page wiki, monthly worklog |
 | `docs/README.md` | Index of the docs in `MD/` |
 
